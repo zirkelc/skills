@@ -1,0 +1,24 @@
+{
+  "name": "zirkelc-skills",
+  "owner": {
+    "name": "Chris Cook",
+    "url": "https://github.com/zirkelc"
+  },
+  "metadata": {
+    "description": "Personal skills of Chris Cook as one Claude Code plugin"
+  },
+  "plugins": [
+    {
+      "name": "zirkelc",
+      "source": "./",
+      "description": "Personal skills: git commits and pull requests, GitHub issues and upstream tracking, Orca handoffs and moves, terminal demos, repo logos and READMEs, and project scaffolding.",
+      "author": {
+        "name": "Chris Cook",
+        "url": "https://github.com/zirkelc"
+      },
+      "homepage": "https://github.com/zirkelc/skills",
+      "category": "productivity",
+      "keywords": ["skills", "git", "github", "orca", "terminal", "scaffolding"]
+    }
+  ]
+}

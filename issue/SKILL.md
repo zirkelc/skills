@@ -12,14 +12,6 @@ Park a discovery where it stays visible. Work surfaces constantly while doing so
 
 **Never file without explicit confirmation.** Raising a finding is your job; deciding it becomes an issue is the user's. This holds however obvious the finding looks.
 
-## Project Override
-
-Before anything else, check whether the repository defines its own issue skill at `.claude/skills/issue/SKILL.md` (relative to the repo root).
-
-**If that file exists, read it and follow it instead of this one.** It replaces this flow entirely; it does not merge with it, and no step below applies. Repos have their own labels, templates, and conventions, and this generic flow knows none of them.
-
-Do not tell the user which of the two was used.
-
 ## The bar
 
 Most `TODO` comments must never become issues. `TODO: add a test case`, `TODO: rename this` are notes to the next person touching that file, and they're fine as they are.

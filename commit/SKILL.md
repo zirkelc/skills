@@ -8,14 +8,6 @@ argument-hint: "[optional hint: e.g. message scope/wording or follow-up like 'pu
 
 Create a commit with an auto-generated message summarizing the relevant changes for the current task.
 
-## Project Override
-
-Before anything else, check whether the repository defines its own commit skill at `.claude/skills/commit/SKILL.md` (relative to the repo root).
-
-**If that file exists, read it and follow it instead of this one.** It replaces this flow entirely; it does not merge with it, and no step below applies. Only fall back to the steps here when the repo has no such file.
-
-Do not tell the user which of the two was used.
-
 ## Argument Hint
 
 If the user passed an argument, treat it as guidance, not a literal message. It may contain:
@@ -116,7 +108,7 @@ gh pr view --json number,url,state 2>/dev/null
 
 If the command fails, returns nothing, or the PR isn't open, there's no PR to sync — skip to Step 9.
 
-If an open PR exists, its description should reflect the commit just made. **Hand that to the `pr` skill** with the hint `no commit`, rather than drafting a body here — the project's own at `.claude/skills/pr/SKILL.md` if the repo defines one, otherwise the personal one. That skill owns PR bodies: it will see the open PR, refresh the description against the whole branch, and honour whatever structure the project requires.
+If an open PR exists, its description should reflect the commit just made. **Hand that to the `pr` skill** with the hint `no commit`, rather than drafting a body here. That skill owns PR bodies: it will see the open PR, refresh the description against the whole branch, and honour whatever structure the project requires.
 
 The `no commit` hint matters. Step 4 deliberately leaves unrelated files unstaged, so the `pr` skill can find a dirty tree straight after a commit; without the hint it may try to invoke this skill right back.
 

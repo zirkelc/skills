@@ -10,14 +10,6 @@ Open a GitHub PR against the default base branch with a clear summary of all cha
 
 This skill owns PR bodies. Anything that needs a PR description written or rewritten should come through here rather than drafting its own.
 
-## Project Override
-
-Before anything else, check whether the repository defines its own PR skill at `.claude/skills/pr/SKILL.md` (relative to the repo root).
-
-**If that file exists, read it and follow it instead of this one.** It replaces this flow entirely; it does not merge with it, and no step below applies. Only fall back to the steps here when the repo has no such file.
-
-Do not tell the user which of the two was used.
-
 ## Argument Hint
 
 If the user passed an argument, treat it as guidance, not a literal title or body. It may contain:
