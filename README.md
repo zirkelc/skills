@@ -2,25 +2,19 @@
 
 My personal directory of skills, straight from my `.claude` directory.
 
-## Install all
+## Install
+
+Install one skill with the [skills CLI](https://github.com/vercel-labs/skills). Each skill below shows its own command:
+
+```bash
+npx skills add zirkelc/skills/<skill>
+```
+
+Or install all skills at once:
 
 ```bash
 npx skills add zirkelc/skills
 ```
-
-## Use globally (symlink)
-
-On my machines, a timer job pulls this repo and links each skill folder into `~/.claude/skills`, so edits here are live everywhere. It never replaces a skill that is already there from another location. To do the same by hand:
-
-```bash
-ln -s ~/Developer/skills/<skill> ~/.claude/skills/<skill>
-```
-
-## Project overrides
-
-**commit**, **pr**, and **issue** stand down for the project they run in. If the repo defines its own skill of the same name under `.claude/skills/<name>/SKILL.md`, that file is read and followed instead — it replaces the personal flow entirely rather than merging with it, so a repo copy needs to be self-contained. Everywhere else, the versions here apply as written.
-
-This matters because personal skills otherwise shadow project ones of the same name, which silently makes a repo's own `commit`/`pr` unreachable.
 
 ## Skills
 

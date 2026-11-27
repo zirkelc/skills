@@ -1,0 +1,27 @@
+{
+  "name": "zirkelc",
+  "description": "Personal skills of Chris Cook: git commits and pull requests, GitHub issues and upstream tracking, Orca handoffs and moves, terminal demos, repo logos and READMEs, and project scaffolding.",
+  "author": {
+    "name": "Chris Cook",
+    "url": "https://github.com/zirkelc"
+  },
+  "homepage": "https://github.com/zirkelc/skills",
+  "repository": "https://github.com/zirkelc/skills",
+  "keywords": ["skills", "git", "github", "orca", "terminal", "scaffolding"],
+  "skills": [
+    "./commit",
+    "./create-claude-code-mod",
+    "./handoff-doc",
+    "./issue",
+    "./orca-handoff",
+    "./orca-move",
+    "./pr",
+    "./release-please",
+    "./repo-logo",
+    "./repo-readme",
+    "./terminal-demo",
+    "./track",
+    "./typescript-package",
+    "./vscode-extension"
+  ]
+}
