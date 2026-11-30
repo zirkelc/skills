@@ -1,6 +1,6 @@
 {
   "name": "zirkelc",
-  "description": "Personal skills of Chris Cook: git commits and pull requests, GitHub issues and upstream tracking, Orca handoffs and moves, terminal demos, repo logos and READMEs, and project scaffolding.",
+  "description": "Personal skills of Chris Cook: git commits and pull requests, GitHub issues and upstream tracking, Orca handoffs and moves, terminal demos and desktop app videos, repo logos and READMEs, and project scaffolding.",
   "author": {
     "name": "Chris Cook",
     "url": "https://github.com/zirkelc"
@@ -11,6 +11,7 @@
   "skills": [
     "./commit",
     "./create-claude-code-mod",
+    "./desktop-demo",
     "./handoff-doc",
     "./issue",
     "./orca-handoff",

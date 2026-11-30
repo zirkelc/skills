@@ -90,6 +90,12 @@ Each skill is tagged with how it can be invoked:
   npx skills add zirkelc/skills/terminal-demo
   ```
 
+- **desktop-demo**: Make launch videos, teasers and README demos of a desktop app, mostly as a mock macOS desktop animated in [Remotion](https://www.remotion.dev): a starter kit with wallpaper, menu bar, Dock, windows, a cursor with clicks, captions, badges and an end card. Writes concepts and builds several videos in parallel with sub-agents, checks every render with stills, frame counts and contact sheets, gets an independent review, and shows the versions on a review page with embedded previews. Has the timing and readability rules for a muted phone feed, and helpers to record the real app on macOS with ScreenCaptureKit. Requires Node with pnpm and ffmpeg, and Xcode command line tools for the recording helpers.
+  - `invocable: auto`
+  ```bash
+  npx skills add zirkelc/skills/desktop-demo
+  ```
+
 ### Performance
 
 - **autoresearch** moved to its own repository, with its history: [zirkelc/autoresearch-skill](https://github.com/zirkelc/autoresearch-skill). It runs a performance campaign on any repo as an autoresearch loop, and it outgrew a directory here: a method, two references, five templates and a working harness per runtime.
