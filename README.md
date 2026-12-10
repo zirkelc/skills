@@ -36,6 +36,14 @@ Each skill is tagged with how it can be invoked:
   npx skills add zirkelc/skills/pr
   ```
 
+### Review
+
+- **second-opinion**: Get an independent second opinion on a proposed design, plan, implementation or decision from a fresh reviewer subagent, Fable at high effort by default (optional arguments `model` and `effort`). The reviewer does not see the conversation, so it is not anchored on the author's reasoning: the agent writes a brief with the proposal, the goal, the constraints, the rejected alternatives and the decided points, but not its own verdict. The reviewer reads the code to verify each claim, stays read-only, and returns a verdict, findings with a failure scenario, a severity and a confirmed or plausible status, one alternative and the open questions. The agent then checks each finding and marks it as fix, skip or reject before it reports to the user. Requires Claude Code v2.1.292 or later (for the per-invocation `effort`).
+  - `invocable: auto`
+  ```bash
+  npx skills add zirkelc/skills/second-opinion
+  ```
+
 ### Sessions
 
 - **handoff-doc** — Hand off the current session to a fresh agent. Writes a self-contained markdown document (task, context, errors, reproduction, snippets, next steps) so a new agent can continue the work, often in another repo.
